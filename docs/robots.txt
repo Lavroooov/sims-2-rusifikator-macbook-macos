@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lavroooov.github.io/sims-2-rusifikator-macbook-macos/sitemap.xml
